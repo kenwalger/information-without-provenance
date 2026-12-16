@@ -1,0 +1,24 @@
+[project]
+name = "vernholt-certificate"
+version = "0.1.0"
+description = "Print-ready Vernholt Secretariat Certificates of Attendance"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [{ name = "Ken W. Alger" }]
+dependencies = ["reportlab>=4.2,<6"]
+
+[project.scripts]
+make-certificates = "vernholt_certificate.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "pypdf>=5"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/vernholt_certificate"]
