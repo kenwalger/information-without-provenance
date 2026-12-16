@@ -32,10 +32,3 @@ cd certificate
 uv sync
 uv run make-certificates --count 60 --url https://github.com/YOU/YOUR-REPO --bleed --out print/certificates.pdf
 ```
-
-## Before February 23
-
-- **Repository URL:** replace `[DEMO REPO URL]` on Slide 8, and generate the certificates with `--url` so the QR code is real.
-- **The Secretariat's look:** the colors and seal are an original design, not taken from vernholtsecretariat.org. Swap in the site's identity if you want all three to match. The editable design is on the Vernholt Secretariat print kit canvas in Claude.
-- **Rehearse** with `talk/Information-Without-Provenance-Talk-Script.md`. The target is 19 to 20 minutes.
-- **Record a fallback** run of `uv run vernholt-demo all` and keep it on the laptop and a USB stick.
